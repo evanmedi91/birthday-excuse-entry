@@ -18,6 +18,7 @@ def main():
     target = os.path.join(out_dir, "entry.txt")
     with open(target, "w", encoding="utf-8") as out:
         out.write(EXCUSE)
+    # One line, 109 characters, well under the 200-character gate.
     os.chmod(target, 0o644)
 
 
